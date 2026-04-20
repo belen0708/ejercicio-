@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <style>
+        :root{ --bs-primary:#7a1f1f}
+    </style>
+    <style>
+        :root{
+            --bs-primary: #7a1f1f;
+            --bs-primary-rgb: 122, 31, 31;
+            --oruro-acento: #c9961e;
+            --bs-link-color: #922929;
+            --bs-link-hover-color: #5b1717;
+        }
+        [data-bs-theme="dark"]{
+            --bs-primary: #d94b4b;
+            --bs-primary-rgb: 217, 75, 75;
+            --oruro-acento: #f2d27a;
+            --bs-link-color: #ff8a8a;
+            --bs-link-hover-color: #ffc1c1;
+        }
+    </style>
+</head>
+<body>
+    <p class="text-primary">Si cambia a primary este texto</p>
+    <button class="btn btn-primary">enviar</button>
+    <h2 class="text-primary"> titulo importante</h2>
+    <p class="text-body-secondary">texto secundario(mas suave)</p>
+    <div class="bg-dark text-white p-3 rounded">legible en oscuro</div>
+    <div class="p-3 rounded bg-primary-subtle border-primary-subtle">
+        <strong class="text-primary-emphasis"> kardex:</strong>
+        <span class="text-body-secondary"> ultima actualizacion hoy</span>
+        <html data-bs-theme="dark">
+            <div class="bg-body-tertiary p-3">este fondo se adpta al modo</div>
+        </html>
+        <span class="badge" style="background: var(--oruro-acento); color: #1b1b1b">laboratorio</span>
+    </div>
+    
+    <div class="bg-secondary text-dark p-2 rounded">aviso legible</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+</html>
